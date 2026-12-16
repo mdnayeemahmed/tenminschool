@@ -1,0 +1,128 @@
+{
+  "notices": [
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার সময়সূচি প্রকাশিত",
+      "body_en": "The exam routine is now available. Check the date and time for each subject before your first paper.",
+      "body_bn": "পরীক্ষার সময়সূচি প্রকাশ করা হয়েছে। প্রথম পরীক্ষার আগে প্রতিটি বিষয়ের তারিখ ও সময় দেখে নিন।",
+      "published_at": "19:30:00",
+      "is_read": false,
+      "published_hours_ago": 2
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যোগ হয়েছে",
+      "body_en": "A Maths revision class has been added for Thursday at 4 PM. Join from your class schedule.",
+      "body_bn": "বৃহস্পতিবার বিকেল ৪টায় গণিতের রিভিশন ক্লাস যোগ হয়েছে। ক্লাসের সময়সূচি থেকে যোগ দিন।",
+      "published_at": "19:45:00",
+      "is_read": false,
+      "published_days_ago": 1
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "is_read": true,
+      "published_days_ago": 2
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "ফি জমা দেওয়ার অনুস্মারক",
+      "body_en": "Please clear this month’s class fees by the 10th.",
+      "body_bn": "এই মাসের ক্লাসের ফি ১০ তারিখের মধ্যে জমা দিন।",
+      "published_at": "20:00:00",
+      "is_read": true,
+      "published_days_ago": 3
+    },
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "classes",
+      "title_en": "Revision worksheet available",
+      "title_bn": "রিভিশন ওয়ার্কশিট পাওয়া যাচ্ছে",
+      "body_en": "The fractions worksheet is in your Maths materials. Try questions 1–8 before the next class.",
+      "body_bn": "ভগ্নাংশের ওয়ার্কশিট গণিতের পাঠ্যসামগ্রীতে আছে। পরের ক্লাসের আগে ১–৮ নম্বর প্রশ্ন অনুশীলন করুন।",
+      "published_at": "20:15:00",
+      "is_read": false
+    },
+    {
+      "id": "n_010",
+      "category": "exams",
+      "title_en": "Mock test results posted",
+      "title_bn": "মক পরীক্ষার ফল প্রকাশিত",
+      "body_en": "Your mock test score and teacher feedback are available in the results section.",
+      "body_bn": "মক পরীক্ষার নম্বর ও শিক্ষকের মন্তব্য ফলাফল বিভাগে পাওয়া যাচ্ছে।",
+      "published_at": "20:25:00",
+      "is_read": false
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "School help desk hours",
+      "title_bn": "স্কুল হেল্প ডেস্কের সময়সূচি",
+      "body_en": "The help desk is available from 2 PM to 5 PM on school days.",
+      "body_bn": "স্কুল খোলা থাকার দিনগুলোতে হেল্প ডেস্ক দুপুর ২টা থেকে বিকাল ৫টা পর্যন্ত চালু থাকবে।",
+      "published_at": "20:35:00",
+      "is_read": true
+    },
+    {
+      "id": "n_012",
+      "category": "classes",
+      "title_en": "Office hours on Wednesday",
+      "title_bn": "বুধবার প্রশ্নোত্তর সেশন",
+      "body_en": "Bring one question from this week’s lessons to Wednesday’s optional 4 PM session.",
+      "body_bn": "বুধবার বিকাল ৪টার ঐচ্ছিক সেশনে এই সপ্তাহের পাঠ থেকে একটি প্রশ্ন নিয়ে আসুন।",
+      "published_at": "20:50:00",
+      "is_read": false
+    }
+  ]
+}
